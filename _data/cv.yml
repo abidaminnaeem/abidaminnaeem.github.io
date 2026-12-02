@@ -1,0 +1,81 @@
+cv:
+  name: Abid Amin Naeem
+  label: Ph.D. Candidate, Computational Science, Engineering & Mathematics
+  email: mabid@vols.utk.edu
+  website: https://abidaminnaeem.github.io/
+  location: Knoxville, TN, USA
+  social_networks:
+  - network: GitHub
+    username: abidaminnaeem
+  - network: LinkedIn
+    username: abidaminnaeem
+  - network: Google Scholar
+    username: Tj9QLmoAAAAJ
+  - network: ORCID
+    username: 0009-0006-8619-6666
+  sections:
+    Summary:
+    - bullet: 'Research focused on scientific machine learning, neural operators, computational physics, and predictive
+        digital twins. Develops scalable, physics-informed computational methods for solving partial differential
+        equations, turbulent flow super-resolution, data assimilation, uncertainty quantification, and quantum scientific
+        machine learning.
+
+
+        <button type="button" class="btn btn-outline-primary" disabled aria-disabled="true">Download Full CV (PDF)</button>
+        <small>Coming soon</small>'
+    Education:
+    - institution: The University of Tennessee, Knoxville
+      location: Knoxville, TN, USA
+      url: https://www.utk.edu/
+      area: Computational Science, Engineering & Mathematics
+      studyType: Ph.D.
+      start_date: 2024-08
+    - institution: North Carolina State University
+      location: Raleigh, NC, USA
+      url: https://www.ncsu.edu/
+      area: Computational Science, Engineering & Mathematics
+      studyType: M.S.
+      start_date: 2022-08
+      end_date: 2024-05
+    - institution: COMSATS University Islamabad
+      location: Islamabad, Pakistan
+      area: Mathematics
+      studyType: M.S.
+      start_date: 2019-02
+      end_date: 2021-01
+    - institution: Bahauddin Zakariya University
+      location: Multan, Pakistan
+      area: Mathematics
+      studyType: B.S.
+      start_date: 2013-11
+      end_date: 2018-08
+    Honors and Awards:
+    - title: Outstanding Graduate Student Senator Award
+      awarder: Graduate Student Senate, The University of Tennessee, Knoxville
+      date: 2026
+    - title: Outstanding Graduate Student Support Award
+      awarder: Graduate Student Senate, The University of Tennessee, Knoxville
+      date: 2025
+    - title: Travel and Lodging Grants
+      awarder: CADRE-EPIC Data Assimilation Workshop; SIAM Summer School; ICERM Spring School
+      date: 2026
+    - title: Travel and Lodging Grants
+      awarder: Mathematics Research Institute, Ohio State; ICERM Summer School
+      date: 2024
+    - title: Travel and Lodging Grants
+      awarder: Graduate Student Association (APS conferences); NSF-supported SEARCDE
+      date: 2023
+    - title: Fellowship, Graduate Student Support Plan (GSSP)
+      awarder: North Carolina State University
+      date: 2022
+      summary: 2022–2024
+    - title: Talent's Academic Grant in E2S (Energy Environment Solutions)
+      awarder: University of Pau and Pays de l'Adour, France
+      date: 2021
+      summary: 2021–2022
+    Academic Service:
+    - bullet: Minisymposium Organizer, Scientific Machine Learning, SIAM CSE27, Pittsburgh, PA (2027)
+    - bullet: Infrastructure Chair, Learning on Graphs (LoG) Conference, Northeastern University, Boston (2026)
+    - bullet: Invited Speaker, Neural Operators Across Scales, Purdue University ISCL Seminar Series (2026)
+    - bullet: Journal and conference peer reviewing
+    - bullet: Vice President, SIAM NC State University Student Chapter (2023–2024)

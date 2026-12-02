@@ -1,0 +1,20 @@
+# Badge colors (and optional links) for the `abbr` field in _bibliography/papers.bib.
+# Keys must match the abbr value exactly. Entries without a key here get the default theme color.
+"arXiv":
+  color: "#b31b1b"
+"Preprint":
+  color: "#6b7280"
+"MRC":
+  url: https://www.sciencedirect.com/journal/mechanics-research-communications
+  color: "#2b6cb0"
+"AJSE":
+  url: https://link.springer.com/journal/13369
+  color: "#2f855a"
+"SIAM CSE":
+  color: "#1e3a8a"
+"APS DFD":
+  color: "#c05621"
+"APS":
+  color: "#c05621"
+"Chapter":
+  color: "#805ad5"
